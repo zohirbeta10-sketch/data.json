@@ -1,0 +1,30 @@
+{
+  "channels": [
+    {
+      "name": "beIN Sports 1",
+      "url": "https://example.com/live/bein1.m3u8",
+      "logo": "",
+      "category": "قنوات رياضية"
+    },
+    {
+      "name": "beIN Sports 2",
+      "url": "https://example.com/live/bein2.m3u8",
+      "logo": "",
+      "category": "قنوات رياضية"
+    },
+    {
+      "name": "MBC 1",
+      "url": "https://example.com/live/mbc1.m3u8",
+      "logo": "",
+      "category": "قنوات ترفيهية"
+    }
+  ],
+  "match_servers": [
+    "https://example.com/match/server1.m3u8",
+    "https://example.com/match/server2.m3u8",
+    "",
+    "",
+    "",
+    ""
+  ]
+}
