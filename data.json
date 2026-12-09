@@ -1,27 +1,15 @@
 {
   "channels": [
     {
-      "name": "beIN Sports 1",
-      "url": "https://example.com/live/bein1.m3u8",
+      "name": "Bein S. 1",
+      "url": "https://rap6.rapidbackend.shop/pages/flccebtkqlsc/index.html",
       "logo": "",
-      "category": "قنوات رياضية"
-    },
-    {
-      "name": "beIN Sports 2",
-      "url": "https://example.com/live/bein2.m3u8",
-      "logo": "",
-      "category": "قنوات رياضية"
-    },
-    {
-      "name": "MBC 1",
-      "url": "https://example.com/live/mbc1.m3u8",
-      "logo": "",
-      "category": "قنوات ترفيهية"
+      "category": "hot_now"
     }
   ],
   "match_servers": [
-    "https://example.com/match/server1.m3u8",
-    "https://example.com/match/server2.m3u8",
+    "https://rap6.rapidbackend.shop/pages/flccebtkqlsc/index.html",
+    "",
     "",
     "",
     "",
