@@ -1,13 +1,300 @@
 {
-  "portal_servers": [
+  "channels": [
     {
-      "id": "portal_1",
-      "enabled": false,
-      "host": "http://line.atlaspro4k.me/c/",
-      "mac": "00:1A:79:D7:87:46",
-      "bridge_url": ""
+      "name": "Bein 1 AUTO",
+      "url": "https://balance.footballii.ir/hls2/bein1.m3u8",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 AUTO SA",
+      "url": "https://foxtv.sevenlive.shop/watch/FOXTV_CH7/stream.m3u8?sig=bd5f899407b45c1d9c75ab190d673b075397afa04c67396915205f19e60289a5",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 240",
+      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1427.css",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 360",
+      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1313.css",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 480",
+      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1529.css",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 720",
+      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1316.css",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "Bein 1 1080",
+      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1319.css",
+      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
+      "category": "Bein SPORT VIP"
+    },
+    {
+      "name": "BEIN SPORTS 1",
+      "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "+BEIN SPORTS 1",
+      "url": "http://31.43.191.125:8080/live/restream/restream/841.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 2",
+      "url": "http://31.43.191.125:8080/live/restream/restream/842.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 3",
+      "url": "http://31.43.191.125:8080/live/restream/restream/843.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 4",
+      "url": "http://31.43.191.125:8080/live/restream/restream/844.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 5",
+      "url": "http://31.43.191.125:8080/live/restream/restream/845.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 6",
+      "url": "http://31.43.191.125:8080/live/restream/restream/846.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS 7",
+      "url": "http://31.43.191.125:8080/live/restream/restream/847.m3u8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports7.png",
+      "category": "BEIN"
+    },
+    {
+      "name": "BEIN SPORTS NEWS",
+      "url": "https://blcco.linkip.org/live/3464_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/eop20-10.png",
+      "category": "BEIN SPORTS"
+    },
+    {
+      "name": "Alkass 1",
+      "url": "https://blcco.linkip.org/live/1133_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 2",
+      "url": "https://blcco.linkip.org/live/1132_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 3",
+      "url": "https://blcco.linkip.org/live/1131_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 4",
+      "url": "https://blcco.linkip.org/live/1130_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 5",
+      "url": "https://blcco.linkip.org/live/1129_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 6",
+      "url": "https://blcco.linkip.org/live/1128_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alkass 7",
+      "url": "https://blcco.linkip.org/live/1127_.m3u8",
+      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
+      "category": "Alkass"
+    },
+    {
+      "name": "Alwan Sport 1",
+      "url": "https://blcco.linkip.org/live/3461_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
+      "category": "Alwan Sport"
+    },
+    {
+      "name": "Alwan Sport 2",
+      "url": "https://blcco.linkip.org/live/3460_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
+      "category": "Alwan Sport"
+    },
+    {
+      "name": "Alwan Sport 3",
+      "url": "https://blcco.linkip.org/live/3459_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
+      "category": "Alwan Sport"
+    },
+    {
+      "name": "Alwan Sport 4",
+      "url": "https://blcco.linkip.org/live/3458_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
+      "category": "Alwan Sport"
+    },
+    {
+      "name": "Alwan Sport 5",
+      "url": "https://blcco.linkip.org/live/3457_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
+      "category": "Alwan Sport"
+    },
+    {
+      "name": "SHAID SPORTS",
+      "url": "https://blcco.linkip.org/live/2475_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/shahid10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "AHLY SD",
+      "url": "https://blcco.linkip.org/live/1143_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "AHLY HD",
+      "url": "https://blcco.linkip.org/live/1615_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "AHLY FHD",
+      "url": "https://blcco.linkip.org/live/1146_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "Zamalek",
+      "url": "https://blcco.linkip.org/live/1145_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1920px10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "NILE SPORTS",
+      "url": "https://blcco.linkip.org/live/1122_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/nile_s10.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "AD SPORTS 1",
+      "url": "https://blcco.linkip.org/live/1142_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1be46010.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "AD SPORTS 2",
+      "url": "https://blcco.linkip.org/live/1141_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1be46010.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "ALRABIAA",
+      "url": "https://blcco.linkip.org/live/2174_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1280px12.png",
+      "category": "ARAB Sport"
+    },
+    {
+      "name": "DAZN 1",
+      "url": "https://blcco.linkip.org/live/707_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
+      "category": "DAZN SPORT"
+    },
+    {
+      "name": "DAZN 2",
+      "url": "https://blcco.linkip.org/live/706_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
+      "category": "DAZN SPORT"
+    },
+    {
+      "name": "DAZN 3",
+      "url": "https://blcco.linkip.org/live/705_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
+      "category": "DAZN SPORT"
+    },
+    {
+      "name": "DAZN 4",
+      "url": "https://blcco.linkip.org/live/704_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
+      "category": "DAZN SPORT"
+    },
+    {
+      "name": "WWE",
+      "url": "https://blcco.linkip.org/live/487_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/wwe_ne10.png",
+      "category": "DAZN SPORT"
+    },
+    {
+      "name": "SPORT TV 1",
+      "url": "https://blcco.linkip.org/live/720_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
+      "category": "SPORT TV"
+    },
+    {
+      "name": "SPORT TV 2",
+      "url": "https://blcco.linkip.org/live/719_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
+      "category": "SPORT TV"
+    },
+    {
+      "name": "SPORT TV 3",
+      "url": "https://blcco.linkip.org/live/718_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
+      "category": "SPORT TV"
+    },
+    {
+      "name": "SPORT TV 4",
+      "url": "https://blcco.linkip.org/live/717_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
+      "category": "SPORT TV"
+    },
+    {
+      "name": "SPORT TV 5",
+      "url": "https://blcco.linkip.org/live/716_.m3u8",
+      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
+      "category": "SPORT TV"
+    },
+    {
+      "name": "اهداف مباراة برشلونة وفياريال (3-2) الدوري الاسباني",
+      "url": "https://rty1.stad90.com/UpFiles/important/132/2026/11/22/321295/0.m3u8",
+      "logo": "https://img.btolat.com/2026/11/22/video/96349/l.jpg?v=39",
+      "category": "GOAL SPORT"
     }
   ],
-  "channels": [],
-  "match_servers": []
+  "match_servers": [
+    "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+    "https://balance.footballii.ir/hls2/bein1.m3u8",
+    "https://blcco.linkip.org/live/3464_.m3u8",
+    "",
+    "",
+    ""
+  ]
 }
