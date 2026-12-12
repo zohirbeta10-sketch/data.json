@@ -1,1728 +1,371 @@
 {
   "channels": [
     {
-      "name": "Bein 1 AUTO",
-      "url": "https://balance.footballii.ir/hls2/bein1.m3u8",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "محمد الشعرواي",
+      "url": "https://blc2cr.linkip.org/live/90094_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 AUTO SA",
-      "url": "https://foxtv.sevenlive.shop/watch/FOXTV_CH7/stream.m3u8?sig=bd5f899407b45c1d9c75ab190d673b075397afa04c67396915205f19e60289a5",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "مصطفى اسماعيل",
+      "url": "https://blc2cr.linkip.org/live/90095_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1427.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "محمد رفعت",
+      "url": "https://blc2cr.linkip.org/live/90096_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1313.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "المنشاوي",
+      "url": "https://blc2cr.linkip.org/live/90097_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1529.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "عبد الباسط عبد الصمد",
+      "url": "https://blc2cr.linkip.org/live/90100_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1316.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "مشاري العفاسي",
+      "url": "https://blc2cr.linkip.org/live/90102_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 1 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1319.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "ماهر المعيقلي",
+      "url": "https://blc2cr.linkip.org/live/90103_.m3u8",
+      "logo": "",
+      "category": "قرآن"
     },
     {
-      "name": "Bein 2 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1430.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "bein sport 1 hd",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "Bein 2 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1430.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "bein sport 1 fhd",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "Bein 2 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1538.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
+      "name": "bein sport 1 os",
+      "url": "http://js.newjavalibrary.world:8080/assets/CsrsaFYFKo4MuziKdPkb1BElYSLJUI3XQ6tfXlnT107bOx2Ei6/myvs8QGJp1i2Uju0lgp8zwhBgV70LX6U5bjpYiiaSDyQEd1lTR/1319.css?x=/hls",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "Bein 2 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1325.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 2 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1328.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 3 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1433.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 3 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1331.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 3 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1541.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 3 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1334.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 3 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1337.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 4 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1448.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 4 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1340.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 4 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1544.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 4 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1343.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 4 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1346.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 5 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1451.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 5 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1349.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 5 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1547.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 5 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1571.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 5 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1355.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 6 240",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1556.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 6 360",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1556.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 6 480",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1358.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 6 720",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1361.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 6 1080",
-      "url": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1364.css|User-Agent=OSCARTV2021&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP"
-    },
-    {
-      "name": "Bein 1 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/179.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 1 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/177.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 1 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/178.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 1 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/265.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 2 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/184.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 2 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/180.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 2 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/181.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 2 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/266.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 3 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/187.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 3 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/185.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 3 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/186.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 3 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/267.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 4 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/191.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 4 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/189.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 4 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/190.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 4 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/268.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 5 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/202.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 5 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/200.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 5 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/201.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 5 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/269.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 6 LOW",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/211.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 6 SD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/203.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 6 HD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/209.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 6 FHD",
-      "url": "http://startseven.tn:2052/live/09746171/15445345/270.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 2"
-    },
-    {
-      "name": "Bein 1 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash1sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 1 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash1hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 1 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash1fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash2sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash2hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash2fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash3sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash3hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 2 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash3fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 4 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash4sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 4 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash4hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 4 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash4fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 5 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash5sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 5 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash5hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 5 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash5fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 6 SD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash6sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 6 HD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash6hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "Bein 6 FHD",
-      "url": "https://wideiptv.mandoosports.workers.dev/liveflash56hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "Bein SPORT VIP 3"
-    },
-    {
-      "name": "BEIN 4K",
-      "url": "https://alok.mohamedabomalek632.workers.dev/624.ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/latest10.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 1 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/29.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 2 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/30.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 3 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/31.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 4 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/32.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 5 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/33.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 6 SD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/34.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 1 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/22.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 2 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/23.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 3 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/24.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 4 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/25.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 5 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/26.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 6 HD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/27.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 1 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/10.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 2 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/11.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 3 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/12.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 4 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/13.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 5 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/14.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "BEIN SPORTS 6 FHD",
-      "url": "https://alok.mohamedabomalek632.workers.dev/15.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORT PLUS"
-    },
-    {
-      "name": "FLASH SPORTS 1 LOW",
-      "url": "https://man1ted.com/watch/beee1.m3u8|User-Agent=Dalvik/2.1.0 (Linux;Android9;Build/PI)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 1 SD",
-      "url": "https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein1-720p.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 14; PJD110 Build/UQ1A.240205.11021056; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.82 Safari/537.36&Referer=",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 1 HD",
-      "url": "http://1748036.765419437.growthtry.com/8zpo3GsVY7/beneficial2concern/652310?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 1 FHD",
-      "url": "http://1748036.765419437.growthtry.com/8zpo3GsVY7/beneficial2concern/652310?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 2 SD",
-      "url": "https://website.ahmidiraq100.store/ch103/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 2 HD",
-      "url": "https://website.ahmidiraq100.store/ch106/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 SD",
-      "url": "https://website.ahmidiraq100.store/ch104/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 HD",
-      "url": "https://website.ahmidiraq100.store/ch108/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 SD",
-      "url": "https://website.ahmidiraq100.store/ch105/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 HD",
-      "url": "https://website.ahmidiraq100.store/ch105/1080p.m3u8|User-Agent=alktlin12&Referer=alktlin12",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 1 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/14.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 1 HD",
-      "url": "https://s1.beinconnect.us/index.php?hls=BEIN-1.m3u8",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 1 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/7.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 2 LOW",
-      "url": "https://man1ted.com/watch/beee2.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 2 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/24.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 2 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/15.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "+FLASH SPORTS 2 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/8.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 LOW",
-      "url": "https://man1ted.com/watch/beee3.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/25.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/16.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 3 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/9.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 LOW",
-      "url": "https://man1ted.com/watch/beee4.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/26.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/17.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 4 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/10.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 5 LOW",
-      "url": "https://man1ted.com/watch/beee5.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 5 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/27.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 5 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/18.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 5 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/11.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 6 LOW",
-      "url": "https://man1ted.com/watch/beee6.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 6 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/28.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 6 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/19.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 6 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/12.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 7 LOW",
-      "url": "https://man1ted.com/watch/beee7.m3u8|User-Agent=Dart/3.11 (dart:io)&Referer=https://man1ted.com/",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 7 SD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/29.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 7 HD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/20.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "FLASH SPORTS 7 FHD",
-      "url": "http://not.hattricktv.mom/live/32432434/32432434/13.ts",
-      "logo": "https://i19.servimg.com/u/f19/20/02/64/33/flash_10.jpg",
-      "category": "FLASH SPORTS"
-    },
-    {
-      "name": "BEIN SPORTS 1",
+      "name": "bein sport 1080p",
       "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN"
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "+BEIN SPORTS 1",
-      "url": "http://31.43.191.125:8080/live/restream/restream/841.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN"
+      "name": "bein sport ed",
+      "url": "https://edge22.776740.ir.cdn.ir/hls2/sport.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 2",
-      "url": "http://31.43.191.125:8080/live/restream/restream/842.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN"
+      "name": "bein sport 2 hd",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 3",
-      "url": "http://31.43.191.125:8080/live/restream/restream/843.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN"
+      "name": "bein sport 2 fhd",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 4",
-      "url": "http://31.43.191.125:8080/live/restream/restream/844.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN"
+      "name": "bein sport 3 hd",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 5",
-      "url": "http://31.43.191.125:8080/live/restream/restream/845.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN"
+      "name": "bein sport 4",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 6",
-      "url": "http://31.43.191.125:8080/live/restream/restream/846.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN"
+      "name": "bein sport 5",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 7",
-      "url": "http://31.43.191.125:8080/live/restream/restream/847.m3u8",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports7.png",
-      "category": "BEIN"
+      "name": "bein sport 6",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 1 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13614&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS AP"
+      "name": "bein sport 7",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 1 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78378&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS AP"
+      "name": "bein sport 8",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 1 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13608&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS AP"
+      "name": "bein sport 9",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8",
+      "logo": "",
+      "category": "bein sport"
     },
     {
-      "name": "BEIN SPORTS 2 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13615&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 1",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341000&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 2 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78379&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 2",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341099&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 2 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13607&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 3",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341098&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 3 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13616&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 3 (2)",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341097&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 3 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=89342&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 4",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341096&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 3 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13606&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 5",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341095&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 4 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13617&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS AP"
+      "name": "alwan sport 6",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1341094&extension=ts&play_token=vNfacktN7w",
+      "logo": "",
+      "category": "alwan sport"
     },
     {
-      "name": "BEIN SPORTS 4 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78381&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ثمانية 1",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1297591&extension=ts&play_token=vQ4VVVcUQJ",
+      "logo": "",
+      "category": "ثمانية"
     },
     {
-      "name": "BEIN SPORTS 4 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13605&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ثمانية 2",
+      "url": "http://line.atlaspro4k.me/play/live.php?mac=00:1A:79:D7:87:46&stream=1297589&extension=ts&play_token=lIUEekSvig",
+      "logo": "",
+      "category": "ثمانية"
     },
     {
-      "name": "BEIN SPORTS 5 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13618&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ابوظبي الرياضية 1",
+      "url": "https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_sports_1/abudhabi_sports_1_dash_enc/index.mpd",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BEIN SPORTS 5 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78382&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ابوظبي الرياضية 2",
+      "url": "https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_sports_2/abudhabi_sports_2_dash_enc/index.mpd",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BEIN SPORTS 5 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13604&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS AP"
+      "name": "الكويت رياضية 1",
+      "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BEIN SPORTS 6 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13641&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS AP"
+      "name": "الكويت رياضية 2",
+      "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BEIN SPORTS 6 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78383&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ستارز بلاي 1",
+      "url": "https://sps1.starzplayarabia.com/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BEIN SPORTS 6 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13603&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS AP"
+      "name": "ستارز بلاي 2",
+      "url": "https://sps2.starzplayarabia.com/out/v1/15e7d1ffb99746dda03f71dbbbc3c08b/index.mpd",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BeIN SPORTS 1 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798828&extension=ts",
-      "logo": "https://i.servimg.com/u/f24/19/89/15/14/sawigw10.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "العراقية سبورت",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BeIN SPORTS 2 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798829&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "الهداف tv",
+      "url": "https://live.elheddaftv.com:8081/elheddaftvlv/index.m3u8",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BeIN SPORTS 3 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798830&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "presiana tv",
+      "url": "https://scihls.persiana.live/hls/stream.m3u8",
+      "logo": "",
+      "category": "رياضة مختلفة"
     },
     {
-      "name": "BeIN SPORTS 4 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798831&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "القرآن الكريم",
+      "url": "https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/playlist_dvr.m3u8?hdnts=exp=1797035136~acl=/ksaquranlive/ksaquran.smil/*~hmac=a0b7b82ba5349ccd8513ed892e1d28d492c438d8d5a3cbf4226274f5f06c5409",
+      "logo": "",
+      "category": "قنوات اسلامية"
     },
     {
-      "name": "BeIN SPORTS 5 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798832&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "السنة النبوية",
+      "url": "https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/ksasunnapublish/ksasunna_source/hdntl=exp=1797121593~acl=%2fksasunnalive%2fksasunna.smil%2f*~data=hdntl~hmac=05ee169a31d1429828a7e80488adedcfcb11b94c95de59064650c6284f9b9608/chunks_dvr.m3u8",
+      "logo": "",
+      "category": "قنوات اسلامية"
     },
     {
-      "name": "BeIN SPORTS 6 LOW",
-      "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798833&extension=ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS LOW"
+      "name": "مكة",
+      "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اسلامية"
     },
     {
-      "name": "BEIN SPORTS NEWS",
-      "url": "https://blcco.linkip.org/live/3464_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/eop20-10.png",
-      "category": "BEIN SPORTS"
+      "name": "الاستقامة",
+      "url": "http://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+      "logo": "",
+      "category": "قنوات اسلامية"
     },
     {
-      "name": "BEIN SPORTS 1 SD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/81139.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS"
+      "name": "قناة التناصح",
+      "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
+      "logo": "",
+      "category": "قنوات اسلامية"
     },
     {
-      "name": "BEIN SPORTS 1 HD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/81130.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS"
+      "name": "Mbc 3",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 1 FHD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/73772.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
-      "category": "BEIN SPORTS"
+      "name": "أطفال و مواهب",
+      "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 2 SD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/81140.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS"
+      "name": "تلفزيون البهاء",
+      "url": "http://platform.topuphost.com:8577/live/baha1/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 2 HD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/81131.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS"
+      "name": "البهاء 2",
+      "url": "http://platform.topuphost.com:8577/live/baha2/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 2 FHD",
-      "url": "http://majestictv.info:25461/live/264181942847/167386972200/73773.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
-      "category": "BEIN SPORTS"
+      "name": "zoomoo hd",
+      "url": "https://zoomoo-samsungau.amagi.tv/playlist1080p.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 3 SD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/18109.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS"
+      "name": "Zarook tv",
+      "url": "https://zindisorani.zaroktv.com/hls/stream.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 3 HD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/986996.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS"
+      "name": "سلاسل توم وجيري",
+      "url": "https://v.tom-dzherri.net/video/s/13.mp4",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 3 FHD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/83133.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS"
+      "name": "Trt cokouk kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr:443/master_1440.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 3 4K",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/203887.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
-      "category": "BEIN SPORTS"
+      "name": "Cn arabia",
+      "url": "http://149.100.11.252:8000/play/a056/79364224.m3u8",
+      "logo": "",
+      "category": "قنوات اطفال"
     },
     {
-      "name": "BEIN SPORTS 4 SD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/18108.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS"
+      "name": "الجزيرة مباشر",
+      "url": "https://live-hls-web-aja1-gcp.thehlive.com/AJA1/index.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 4 HD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/986997.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS"
+      "name": "الجزيرة 2",
+      "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 4 FHD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/73360.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS"
+      "name": "العربية مباشر",
+      "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 4 4K",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/203888.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
-      "category": "BEIN SPORTS"
+      "name": "الحدث",
+      "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 5 SD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/18107.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS"
+      "name": "العربي",
+      "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_720p/chunks.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 5 HD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/986998.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS"
+      "name": "سكاي نيوز عربية",
+      "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 5 FHD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/73359.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS"
+      "name": "الميادين",
+      "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     },
     {
-      "name": "BEIN SPORTS 5 4K",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/203889.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
-      "category": "BEIN SPORTS"
-    },
-    {
-      "name": "BEIN SPORTS 6 SD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/18106.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS"
-    },
-    {
-      "name": "BEIN SPORTS 6 HD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/986999.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS"
-    },
-    {
-      "name": "BEIN SPORTS 6 FHD",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/73358.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS"
-    },
-    {
-      "name": "BEIN SPORTS 6 4K",
-      "url": "http://vca.easy747.com:80/live/VCKRCW54BM7V02E/Jq3Z9bVbpb/203890.ts",
-      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
-      "category": "BEIN SPORTS"
-    },
-    {
-      "name": "beIN Sport 1 English",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd&keys=335DAD778109954503DCBB21DC92015F:24bfd75d436cbf73168a2a2dccd40281",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/3840px10.png",
-      "category": "beIN Sport English"
-    },
-    {
-      "name": "beIN Sport 2 English",
-      "url": "https://otte.cache.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd&keys=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/3840px10.png",
-      "category": "beIN Sport English"
-    },
-    {
-      "name": "beIN Sport 3 English",
-      "url": "https://onconnect.yoo7.com/h11-playerflash-html?id=https://otte.cache.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd&keys=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/3840px10.png",
-      "category": "beIN Sport English"
-    },
-    {
-      "name": "Premier SPORT 1",
-      "url": "https://otte.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd&keys=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/3840px10.png",
-      "category": "beIN Sport English"
-    },
-    {
-      "name": "Alkass 1",
-      "url": "https://blcco.linkip.org/live/1133_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 2",
-      "url": "https://blcco.linkip.org/live/1132_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 3",
-      "url": "https://blcco.linkip.org/live/1131_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 4",
-      "url": "https://blcco.linkip.org/live/1130_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 5",
-      "url": "https://blcco.linkip.org/live/1129_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 6",
-      "url": "https://blcco.linkip.org/live/1128_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Alkass 7",
-      "url": "https://blcco.linkip.org/live/1127_.m3u8",
-      "logo": "https://i80.servimg.com/u/f80/20/63/07/15/blad10.png",
-      "category": "Alkass"
-    },
-    {
-      "name": "Thmanyah 1",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd&keys=714c789c76686632652eefc19f18c3db:962cee49ee9422b44a6c60a7999854ad",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/138.png",
-      "category": "Thmanyah"
-    },
-    {
-      "name": "Thmanyah 2",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd&keys=97e293d59ed72db87f12fe7075d8bb4c:c633955e4477ed5acbae68a2b0f1d216",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/138.png",
-      "category": "Thmanyah"
-    },
-    {
-      "name": "Thmanyah 3",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd&keys=4bc8e4e871589a45e7c0c7d245c243c6:4c5e8108e0f3cea4b588f5727d3de482",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/138.png",
-      "category": "Thmanyah"
-    },
-    {
-      "name": "Shaid SPORT 1",
-      "url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd&keys=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images29.png",
-      "category": "Shaid SPORT"
-    },
-    {
-      "name": "Shaid SPORT 2",
-      "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd&keys=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images29.png",
-      "category": "Shaid SPORT"
-    },
-    {
-      "name": "Shaid SPORT 3",
-      "url": "https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd&keys=2b6f6b340aa8467785e4e82f9320fb5a:8889701d704078c4d910ed1409413d9b",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images29.png",
-      "category": "Shaid SPORT"
-    },
-    {
-      "name": "Shaid SPORT 4",
-      "url": "https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd&keys=6477160076644679af1028534f03f67e:1267f99705113a62c7782c4d5281a7eb",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images29.png",
-      "category": "Shaid SPORT"
-    },
-    {
-      "name": "Shaid SPORT 5",
-      "url": "https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd&keys=e2df3c205b674360bc6f364ba1090e70:93da2c77bc812bc05a6e20ad8d35ea78",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images29.png",
-      "category": "Shaid SPORT"
-    },
-    {
-      "name": "AD Sports 1",
-      "url": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/Abu_Dhabi_Sports_1_HD/DASH/Abu_Dhabi_Sports_1_HD.mpd&keys=1bec6ac7cd9a02dd75da2278ba3183ef:029edcf6b6c737595445a1a3a390edb3",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images30.png",
-      "category": "AD Sports"
-    },
-    {
-      "name": "AD Sports 2",
-      "url": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/Abu_Dhabi_Sports_2_HD/DASH/Abu_Dhabi_Sports_2_HD.mpd&keys=528afb1be8ef0e74a8fe703e37e493de:1f58c055fe8028ca00226301d6161729",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images30.png",
-      "category": "AD Sports"
-    },
-    {
-      "name": "StarzPlay SPORTS 1",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC/wv-pr/manifest.mpd&keys=47f0ab58f5a81c20b5b69dc494cbe102:1e0719da653c2b4652f0b0bf84d96c74",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/invent10.jpg",
-      "category": "StarzPlay"
-    },
-    {
-      "name": "StarzPlay SPORTS 2",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd&keys=e74c7d697bd26595b196c6b96e2d4f5b:e288110233737502e8af9184098ab50b",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/invent10.jpg",
-      "category": "StarzPlay"
-    },
-    {
-      "name": "StarzPlay SPORTS 3",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC3/wv-pr/manifest.mpd&keys=1fd615ca2c5353fc5393da466ce31cbc:942822c6e7d3b01dd71bffded7ac0aa8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/invent10.jpg",
-      "category": "StarzPlay"
-    },
-    {
-      "name": "StarzPlay Movies",
-      "url": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/Starzplay_Movies/DASH/Starzplay_Movies.mpd&keys=4b59fc6829905f9875d7359cdf6a083b:81474bc4d05be9cb5a6a5bce74da9771",
-      "logo": "https://i.servimg.com/u/f62/20/15/89/97/starz_14.png",
-      "category": "StarzPlay"
-    },
-    {
-      "name": "StarzPlay Series",
-      "url": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/StarzPlay_Series/DASH/StarzPlay_Series.mpd&keys=f9fd1dd7d0716e37456c3e17f27ee7ba:3a00049c27da50ba56f081aef1b2d0b1",
-      "logo": "https://i.servimg.com/u/f62/20/15/89/97/strazp10.png",
-      "category": "StarzPlay"
-    },
-    {
-      "name": "STC Sports 1",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC/wv-pr/manifest.mpd&keys=47f0ab58f5a81c20b5b69dc494cbe102:1e0719da653c2b4652f0b0bf84d96c74",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/139.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Sports 2",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd&keys=e74c7d697bd26595b196c6b96e2d4f5b:e288110233737502e8af9184098ab50b",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/140.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Sports 3",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC3/wv-pr/manifest.mpd&keys=1fd615ca2c5353fc5393da466ce31cbc:942822c6e7d3b01dd71bffded7ac0aa8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/141.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Sports 4",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC4/wv-pr/manifest.mpd&keys=01065be7ffbb268f2aadf7424b8ee24e:79a541c99e9bb7815e257e4a4ff46dbb",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/142.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Family",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCF/wv-pr/manifest.mpd&keys=5b743d2a372f811f09c7fa55b9f842df:c5a1e1a129825f6cf52521c5217126a4",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/143.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Drama",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCD/wv-pr/manifest.mpd&keys=4307d51136956e78dd17fe4884ba66d1:e81223c66a46efacd95b83c9ebbb8c1c",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/144.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC Cinema",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCC/wv-pr/manifest.mpd&keys=27941c358897e06211225526fd7d7a64:386f6b34cd5f1a8b27696fd58ed35613",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/145.png",
-      "category": "STC"
-    },
-    {
-      "name": "STC ثمانية",
-      "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT/wv-pr/manifest.mpd&keys=8ebed7aab13df195c486446acccb4ccc:a514dba4389dbec5a49cc296f838993a",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/146.png",
-      "category": "STC"
-    },
-    {
-      "name": "ON SPORTS AUTO",
-      "url": "https://fastly.live.brightcove.com/6386028928112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYwMjg5MjgxMTIifQ.7pBZHXb93BJ47HBrEiPQvSquoHi92NStYSX3JKYcznQ/playlist-hls.m3u8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS LOW",
-      "url": "http://ar.ycncdn.online/live/006900/index.m3u8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS SD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977937&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS HD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977936&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS FHD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977934&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS 4K",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977935&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS MAX LOW",
-      "url": "http://ar.ycncdn.online/live/007000/index.m3u8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS MAX SD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977941&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS MAX HD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977940&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS MAX FHD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977938&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS MAX 4K",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977939&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS PLUS",
-      "url": "https://fastly.live.brightcove.com/6384149663112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODQxNDk2NjMxMTIifQ.0yJpNEV0ZSId11mURgeaOhXZvov07Uj-VI_0qt0LLSQ/playlist-hls.m3u8",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS PLUS HD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977944&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS PLUS FHD",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977942&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "ON SPORTS PLUS 4K",
-      "url": "http://nexusconnects.org:80/play/live.php?mac=00:1A:79:BB:E0:9C&stream=1977943&extension=ts",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/images34.png",
-      "category": "ON SPORTS"
-    },
-    {
-      "name": "Alwan Sport 1",
-      "url": "https://blcco.linkip.org/live/3461_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 1 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402387&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 1 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402388&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 1 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402389&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 2",
-      "url": "https://blcco.linkip.org/live/3460_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 2 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402384&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 2 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402385&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 2 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402386&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 3",
-      "url": "https://blcco.linkip.org/live/3459_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 3 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402381&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 3 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402382&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 3 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402383&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 4",
-      "url": "https://blcco.linkip.org/live/3458_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 4 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402378&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 4 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402379&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 4 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402380&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 5",
-      "url": "https://blcco.linkip.org/live/3457_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 5 SD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402375&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 5 HD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402376&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "Alwan Sport 5 FHD",
-      "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=402377&extension=ts",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images10.jpg",
-      "category": "Alwan Sport"
-    },
-    {
-      "name": "SHAID SPORTS",
-      "url": "https://blcco.linkip.org/live/2475_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/shahid10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "AHLY SD",
-      "url": "https://blcco.linkip.org/live/1143_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "AHLY HD",
-      "url": "https://blcco.linkip.org/live/1615_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "AHLY FHD",
-      "url": "https://blcco.linkip.org/live/1146_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/aidro_10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "Zamalek",
-      "url": "https://blcco.linkip.org/live/1145_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1920px10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "NILE SPORTS",
-      "url": "https://blcco.linkip.org/live/1122_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/nile_s10.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "AD SPORTS 1",
-      "url": "https://blcco.linkip.org/live/1142_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1be46010.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "AD SPORTS 2",
-      "url": "https://blcco.linkip.org/live/1141_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1be46010.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "ALRABIAA",
-      "url": "https://blcco.linkip.org/live/2174_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/1280px12.png",
-      "category": "ARAB Sport"
-    },
-    {
-      "name": "TNT Sport 1",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd&keys=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/116.png",
-      "category": "TNT Sport"
-    },
-    {
-      "name": "TNT Sport 2",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd&keys=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/116.png",
-      "category": "TNT Sport"
-    },
-    {
-      "name": "TNT Sport 3",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd&keys=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/116.png",
-      "category": "TNT Sport"
-    },
-    {
-      "name": "TNT Sport 4",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd&keys=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-      "logo": "https://i.servimg.com/u/f80/20/63/07/15/116.png",
-      "category": "TNT Sport"
-    },
-    {
-      "name": "DAZN 1",
-      "url": "https://blcco.linkip.org/live/707_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "DAZN SPORT"
-    },
-    {
-      "name": "DAZN 2",
-      "url": "https://blcco.linkip.org/live/706_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "DAZN SPORT"
-    },
-    {
-      "name": "DAZN 3",
-      "url": "https://blcco.linkip.org/live/705_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "DAZN SPORT"
-    },
-    {
-      "name": "DAZN 4",
-      "url": "https://blcco.linkip.org/live/704_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "DAZN SPORT"
-    },
-    {
-      "name": "WWE",
-      "url": "https://blcco.linkip.org/live/487_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/wwe_ne10.png",
-      "category": "DAZN SPORT"
-    },
-    {
-      "name": "MATCH! FOOTBALL 1",
-      "url": "https://video.beeline.tv/live/d/channel319.isml/manifest-stb.mpd&keys=9145a6e0f778e61866f573d4944dd533:d02173d40515fea5c83944f21d0f3114",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "MATCH! FOOTBALL 2",
-      "url": "https://video.beeline.tv/live/d/channel320.isml/manifest-stb.mpd&keys=ce7cf9b28d1a8d874accebc44d7e1fcd:cda18d4d20abd5cc778315abe277feb9",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "MATCH! FOOTBALL 3",
-      "url": "https://video.beeline.tv/live/d/channel321.isml/manifest-stb.mpd&keys=6cfb55b12aaa9df1626a8adaa4f26329:84486e2e8e5fdee2ef8240019923078c",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "Match!",
-      "url": "https://video.beeline.tv/live/d/channel317.isml/manifest-stb.mpd&keys=5e1c798b16d24dc8cbfc7819abf77b4d:4ba5d9aeba2239b425d1cf7b45474333",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "Match! Arena",
-      "url": "https://video.beeline.tv/live/d/channel512.isml/manifest-stb.mpd&keys=9839b170b4fc384f243bffd8929b71a2:34cdd6f3e1bf6a9f9d54e9165abf8c09",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "Match! Premiere",
-      "url": "https://video.beeline.tv/live/d/channel318.isml/manifest-stb.mpd&keys=2bb7b314771ed5eeddd8f44a9aa42740:01f2a8f11bd891655a752c1749f478ec",
-      "logo": "https://i.servimg.com/u/f17/20/28/55/99/match_11.png",
-      "category": "MATCH"
-    },
-    {
-      "name": "Cazé TV 1",
-      "url": "https://a56aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd&keys=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "Cazé TV"
-    },
-    {
-      "name": "Cazé TV 2",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd&keys=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/105d8b10.png",
-      "category": "Cazé TV"
-    },
-    {
-      "name": "SPORT TV 1",
-      "url": "https://blcco.linkip.org/live/720_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
-      "category": "SPORT TV"
-    },
-    {
-      "name": "SPORT TV 2",
-      "url": "https://blcco.linkip.org/live/719_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
-      "category": "SPORT TV"
-    },
-    {
-      "name": "SPORT TV 3",
-      "url": "https://blcco.linkip.org/live/718_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
-      "category": "SPORT TV"
-    },
-    {
-      "name": "SPORT TV 4",
-      "url": "https://blcco.linkip.org/live/717_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
-      "category": "SPORT TV"
-    },
-    {
-      "name": "SPORT TV 5",
-      "url": "https://blcco.linkip.org/live/716_.m3u8",
-      "logo": "https://i.servimg.com/u/f72/20/19/25/60/images11.png",
-      "category": "SPORT TV"
-    },
-    {
-      "name": "اهداف مباراة برشلونة وفياريال (3-2) الدوري الاسباني",
-      "url": "https://rty1.stad90.com/UpFiles/important/132/2026/11/22/321295/0.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://mbv.vortexvisionworks.com/",
-      "logo": "https://img.btolat.com/2026/11/22/video/96349/l.jpg?v=39",
-      "category": "GOAL SPORT"
+      "name": "الشرق",
+      "url": "https://live-news-v2.asharq.com/asharq.m3u8",
+      "logo": "",
+      "category": "قنوات اخبارية"
     }
   ],
-  "match_servers": [
-    "https://balance.footballii.ir/hls2/bein1.m3u8",
-    "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-    "https://blcco.linkip.org/live/3464_.m3u8",
-    "",
-    "",
-    ""
-  ]
+  "match_servers": []
 }
