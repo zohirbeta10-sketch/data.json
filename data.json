@@ -1,910 +1,125 @@
 {
   "channels": [
     {
-      "name": "سورة الفاتحة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/001.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 1 (Server 1)",
+      "url": "https://balance.footballii.ir/hls2/bein1.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "سورة البقرة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/002.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 1 (Server 2)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "آل عمران - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/003.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 2 (Server 1)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "النساء - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/004.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 2 (Server 2)",
+      "url": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "المائدة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/005.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 3 (Server 1)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "الأنعام - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/006.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "BEIN SPORTS HD 3 (Server 2)",
+      "url": "https://late-dawn-78ab.aryaaziz51.workers.dev/bein3.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "الأعراف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/007.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 4",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-4.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "الأنفال - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/008.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 5",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-5.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "التوبة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/009.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 6",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-6.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "سورة يونس - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/010.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 7",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-31-7225fe18-08e4-41e0-907e-491103309baf.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "سورة هود - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/011.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 8",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8",
+      "logo": "https://wenevan.lovable.app/i/xoCWfJ2p.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "يوسف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/012.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
+      "name": "beIN Sport 9",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8",
+      "logo": "https://wenevan.lovable.app/i/tYxzMDEU.png",
+      "category": "BEIN SPORTS AR"
     },
     {
-      "name": "الرعد - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/013.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "إبراهيم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/014.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحجر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/015.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النحل - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/016.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الإسراء - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/017.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الكهف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/018.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "مريم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/019.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "طه - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/020.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحج - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/022.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المؤمنون - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/023.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النور - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/024.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الفرقان - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/025.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الشعراء - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/026.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النمل - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/027.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القصص - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/028.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "العنكبوت - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/029.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الروم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/030.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "لقمان - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/031.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "السجدة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/032.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الأحزاب - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/033.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "سبأ - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/034.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "فاطر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/035.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "يس - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/036.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الصافات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/037.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "ص - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/038.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الزمر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/039.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "غافر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/040.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "فصلت - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/041.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الشورى - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/042.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الزخرف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/043.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الدخان - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/044.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الجاثية - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/045.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الأحقاف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/046.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "محمد - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/047.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الفتح - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/048.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحجرات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/049.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "ق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/050.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الذاريات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/051.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الطور - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/052.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النجم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/053.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القمر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/054.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الرحمن - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/055.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الواقعة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/056.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحديد - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/057.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المجادلة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/058.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحشر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/059.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الممتحنة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/060.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الصف - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/061.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الجمعة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/062.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المنافقون - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/063.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "التغابن - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/064.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الطلاق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/065.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "التحريم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/066.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الملك - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/067.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القلم - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/068.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الحاقة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/069.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المعارج - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/070.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "نوح - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/071.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الجن - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/072.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المزمل - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/073.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المدثر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/074.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القيامة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/075.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الإنسان - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/076.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المرسلات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/077.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النبأ - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/078.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النازعات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/079.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "عبس - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/080.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "التكوير - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/081.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الإنفطار - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/082.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المطففين - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/083.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الإنشقاق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/084.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "البروج - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/085.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الطارق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/086.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الأعلى - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/087.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الغاشية - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/088.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الفجر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/089.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "البلد - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/090.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الشمس - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/091.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الليل - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/092.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الضحى - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/093.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الشرح - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/094.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "التين - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/095.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "العلق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/096.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القدر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/097.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "البينة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/098.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الزلزلة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/099.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "العاديات - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/100.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "القارعة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/101.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "التكاثر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/102.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "العصر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/103.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الهمزة - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/104.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الفيل - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/105.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "قريش - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/106.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الماعون - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/107.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الكوثر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/108.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الكافرون - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/109.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "النصر - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/110.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "المسد - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/111.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الإخلاص - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/112.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الفلق - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/113.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "الناس - Maher Al-Muaiqly",
-      "url": "https://server12.mp3quran.net/maher/114.mp3",
-      "logo": "https://i.postimg.cc/FK7LDK6z/Maher.jpg",
-      "category": "Quran - Maher Al-Muaiqly"
-    },
-    {
-      "name": "سورة الفاتحة - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/001.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "سورة البقرة - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/002.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "آل عمران - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/003.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "طه - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/020.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الحج - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/022.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "يس - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/036.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الرحمن - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/055.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الملك - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/067.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الإخلاص - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/112.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الفلق - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/113.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "الناس - Saad Al-Ghamdi",
-      "url": "https://server7.mp3quran.net/s_gmd/114.mp3",
-      "logo": "https://i.postimg.cc/0288dB6H/Saad-Alghamidy.jpg",
-      "category": "Quran - Saad Al-Ghamdi"
-    },
-    {
-      "name": "سورة الفاتحة - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/001.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "آل عمران - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/003.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الكهف - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/018.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "يس - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/036.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الرحمن - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/055.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الملك - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/067.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الإخلاص - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/112.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الفلق - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/113.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "الناس - Raad Kurdi",
-      "url": "https://server6.mp3quran.net/kurdi/114.mp3",
-      "logo": "https://i.postimg.cc/mZH7vVSw/Raad.jpg",
-      "category": "Quran - Raad Kurdi"
-    },
-    {
-      "name": "سورة الفاتحة - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/001.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "سورة البقرة - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/002.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "الكهف - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/018.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "يس - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/036.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "الملك - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/067.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "الناس - Peshawa Qadir",
-      "url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/114.mp3",
-      "logo": "https://i.postimg.cc/Z5CbQs8Y/Peshawa.jpg",
-      "category": "Quran - Peshawa Qadir"
-    },
-    {
-      "name": "سورة الفاتحة - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/001.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "آل عمران - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/003.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "سورة يونس - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/010.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "فاطر - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/035.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "يس - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/036.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "الرحمن - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/055.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
-    },
-    {
-      "name": "الناس - Shakoor",
-      "url": "https://server6.mp3quran.net/shakoor/114.mp3",
-      "logo": "https://i.postimg.cc/y8VywzqY/Ramaddan-Shukr-200.jpg",
-      "category": "Quran - Shakoor"
+      "name": "BEIN SPORT",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/RLrMBlm-w.png",
+      "category": "BEIN SPORTS AR"
     },
     {
       "name": "beIN SPORTS XTRA",
       "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
       "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
-      "category": "beIN SPORTS XTRA"
+      "category": "BEIN SPORTS AR"
     },
     {
       "name": "beIN Sports XTRA",
       "url": "https://live-manifest.production-public.tubi.io/live/2fd3d156-b63c-47c8-9d04-5961ddd9cee8/playlist.m3u8",
       "logo": "https://canvas-lb.tubitv.com/opts/ZznIonCFpZqA2g==/937ec9ac-b4bd-4c16-863b-75dc816129d7/CHgQeDoFMS4xLjlAAQ==",
-      "category": "beIN SPORTS XTRA"
+      "category": "BEIN SPORTS AR"
     },
     {
       "name": "beIN Sports XTRA En Español",
       "url": "https://live-manifest.production-public.tubi.io/live/6cd31e43-d255-4ab4-b065-7f28bd541047/playlist.m3u8",
       "logo": "https://canvas-lb.tubitv.com/opts/y4jAUpeHq4ELHg==/8968101d-cc65-48c7-a102-0a6a46ca55db/CHgQeDoFMS4xLjlAAQ==",
-      "category": "beIN SPORTS XTRA"
+      "category": "BEIN SPORTS AR"
     },
     {
       "name": "beIN SPORTS XTRA",
       "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8?is_lat=[IS_LAT]&us_privacy=[CCPA_Value]",
       "logo": "https://image.xumo.com/v1/channels/channel/99991387/300x300.webp?type=color_onBlack",
-      "category": "beIN SPORTS XTRA"
+      "category": "BEIN SPORTS AR"
     },
     {
       "name": "beIN SPORTS XTRA en Español",
       "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_[PLATFORM]_BeInSportsESP_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=es&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991785&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]",
       "logo": "https://image.xumo.com/v1/channels/channel/99991785/300x300.webp?type=color_onBlack",
-      "category": "beIN SPORTS XTRA"
+      "category": "BEIN SPORTS AR"
+    },
+    {
+      "name": "BEIN HDR",
+      "url": "https://live-aburayhan1112.telewebion.net/ek/faratar/live/playlist.m3u8",
+      "logo": "https://i.postimg.cc/gcSFZKqM/file-0000000017f87246a0e08ec0f3feaffe.png",
+      "category": "BEIN SPORTS AR"
+    },
+    {
+      "name": "bein sports türkiye",
+      "url": "https://andam.uk/ytlive/beinsport/index.m3u8",
+      "logo": "https://cdn.phototourl.com/member/2026-10-10-2a110304-74ab-4e7e-a458-5e29723b508c.jpg",
+      "category": "BEIN SPORTS AR"
     }
   ]
 }
+{
